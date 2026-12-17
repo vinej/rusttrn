@@ -1,0 +1,9 @@
+# rusttrn: Rust training, following the tutorial "Rust from basics to advanced: a 2026 tutorial built around rica".
+# One package per stage of Part 10. Rustlings is a standalone project in `rustlings/`, excluded from this workspace.
+[workspace]
+resolver = "3"
+members = ["stage1"]
+exclude = ["rustlings"]
+
+[workspace.package]
+edition = "2024"
