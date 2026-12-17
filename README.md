@@ -1,7 +1,8 @@
 # rusttrn — Rust training
 
-Exercises for the tutorial **Rust from basics to advanced: a 2026 tutorial built around rica**
-(<https://claude.ai/artifact/VJ5uvj4pkwLsYeXdUBsJo5>), Part 10 "Learning path and exercises".
+Exercises for the tutorial **Rust from basics to advanced: a 2026 tutorial built around rica**, following its Part 10
+"Learning path and exercises". The live doc is <https://claude.ai/artifact/VJ5uvj4pkwLsYeXdUBsJo5>; a snapshot is in
+[`doc/TUTORIAL.md`](doc/TUTORIAL.md).
 
 | Folder | What | Status |
 | --- | --- | --- |
